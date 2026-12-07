@@ -1,64 +1,57 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>גישה לאפליקציה – פילאטיס ללא אלתור</title>
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;700;800;900&display=swap" rel="stylesheet">
+<title>מדריך פילאטיס ללא אלתור · המוצר המלא</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;600;700;800&family=Heebo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#FAF3EA;--accent:#A9654A;--accent-dark:#6E4231;
-  --ink:#4B382D;--paper:#FFFFFF;--line:#FFF3E6;
-}
+:root{--bg:#ffffff;--paper:#FAF3EA;--ink:#4B382D;--ink-soft:#7A7A58;--accent:#A9654A;--accent-dark:#6E4231;--line:#FFF3E6}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Heebo',Arial,sans-serif;background:var(--bg);color:var(--ink);direction:rtl;text-align:right;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px 16px}
-.card{background:var(--paper);border-radius:16px;padding:40px 32px;max-width:460px;width:100%;box-shadow:0 4px 24px rgba(169,101,74,.12)}
-.badge{display:inline-block;background:var(--accent);color:#fff;border-radius:99px;padding:4px 16px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-bottom:16px}
-h1{font-size:28px;font-weight:900;color:var(--accent-dark);line-height:1.15;margin-bottom:8px}
-.sub{font-size:15px;color:var(--ink);opacity:.8;margin-bottom:28px;line-height:1.5}
-.box{background:var(--bg);border:2px solid var(--accent);border-radius:12px;padding:20px 24px;margin-bottom:20px;line-height:1.6}
-.box strong{color:var(--accent-dark)}
-.steps{margin:24px 0 0;padding:0;list-style:none}
-.steps li{padding:10px 0;border-bottom:1px solid var(--line);font-size:14px;display:flex;gap:12px;align-items:flex-start}
-.steps li:last-child{border:none}
-.steps li .num{flex-shrink:0;width:24px;height:24px;background:var(--accent);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:12px}
-.note{margin-top:20px;font-size:12px;color:var(--accent-dark);opacity:.7;text-align:center}
+html,body{background:var(--bg);color:var(--ink)}
+body{font-family:'Frank Ruhl Libre',-apple-system,Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+.top{background:var(--accent-dark);color:var(--paper);text-align:center;padding:11px 16px;font-family:'Heebo',Georgia,serif;font-weight:700;font-size:15px}
+.wrap{max-width:960px;margin:0 auto;padding:28px 16px 56px}
+.head{text-align:center;margin-bottom:22px}
+.kicker{display:inline-block;background:var(--accent);color:var(--paper);padding:6px 14px;border-radius:99px;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
+h1{font-family:'Heebo',Georgia,serif;font-size:clamp(26px,5vw,40px);line-height:1.15;margin-bottom:10px}
+.sub{color:var(--ink-soft);font-size:17px;max-width:640px;margin:0 auto 20px}
+.actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:12px;font-weight:800;font-size:16px;text-decoration:none;border:2px solid transparent}
+.btn.primary{background:var(--accent);color:var(--paper);box-shadow:0 4px 0 var(--accent-dark)}
+.btn.ghost{color:var(--accent-dark);border-color:var(--line);background:var(--paper)}
+.viewer{margin-top:22px;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#000}
+.viewer iframe{display:block;width:100%;height:75vh;min-height:520px;border:0}
+.meta{margin-top:14px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 18px;display:flex;gap:18px;flex-wrap:wrap;color:var(--ink-soft);font-size:14px}
+.meta b{color:var(--ink)}
+.foot{text-align:center;color:var(--ink-soft);font-size:13px;margin-top:28px}
+@media (max-width:600px){.btn{width:100%}.viewer iframe{height:70vh}}
 </style>
 </head>
 <body>
-
-<div class="card">
-  <div class="badge">המוצר הראשי</div>
-  <h1>אפליקציית פילאטיס ללא אלתור</h1>
-  <p class="sub">238 שיעורים מוכנים · 381 כרטיסיות תרגיל · ניהול סטודיו מלא</p>
-
-  <div class="box">
-    <strong>📧 הגישה שלך נשלחה במייל</strong><br>
-    חפשי את המייל שקיבלת לאחר הרכישה — שם תמצאי את לינק הגישה האישי שלך לאפליקציה.
+<div class="top">פילאטיס ללא אלתור</div>
+<main class="wrap">
+  <div class="head">
+    <span class="kicker">מוצר ראשי</span>
+    <h1>מדריך פילאטיס ללא אלתור</h1>
+    <p class="sub">40 כרטיסי תרגיל מפורטים · 20 תבניות שיעור מוכנות · מדריך מדריכה ב-19 פרקים · שיטת בניית שיעור ב-5 שלבים</p>
+    <div class="actions">
+      <a class="btn primary" href="pilates-madrich.pdf" download>⬇ הורדת המדריך (PDF)</a>
+      <a class="btn ghost" href="pilates-madrich.pdf" target="_blank" rel="noopener">פתיחה בלשונית חדשה</a>
+    </div>
   </div>
-
-  <ul class="steps">
-    <li>
-      <div class="num">1</div>
-      <div>פתחי את המייל שנשלח אלייך לאחר הרכישה וחפשי את לינק האפליקציה</div>
-    </li>
-    <li>
-      <div class="num">2</div>
-      <div>בגוגל כרום: לחצי על שלוש נקודות ← "הוסף למסך הבית" — האפליקציה תיפתח כמו כל אפליקציה אחרת</div>
-    </li>
-    <li>
-      <div class="num">3</div>
-      <div>ב-iPhone: לחצי על כפתור השיתוף (□↑) ← "הוסף למסך הבית"</div>
-    </li>
-    <li>
-      <div class="num">4</div>
-      <div>לשמירת תוכן ללא אינטרנט: בתוך האפליקציה לחצי "שמור לשימוש ללא אינטרנט"</div>
-    </li>
-  </ul>
-
-  <p class="note">הגישה שלך היא לצמיתות — אין מנוי חודשי.</p>
-</div>
-
+  <div class="viewer">
+    <iframe src="pilates-madrich.pdf#view=FitH" title="מדריך פילאטיס ללא אלתור"></iframe>
+  </div>
+  <div class="meta">
+    <span>🃏 <b>40 כרטיסי תרגיל</b></span>
+    <span>📋 <b>20 תבניות שיעור</b></span>
+    <span>📖 <b>19 פרקי הדרכה</b></span>
+    <span>✅ <b>שיטת SMART-5</b></span>
+    <span>🔒 <b>לשימוש אישי בלבד</b></span>
+  </div>
+  <p class="foot">לשימוש אישי בלבד. אסורה מכירה מחדש.</p>
+</main>
 </body>
 </html>
